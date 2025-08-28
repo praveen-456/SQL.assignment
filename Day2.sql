@@ -1,0 +1,16 @@
+#11..........................................................................................
+SELECT * FROM Employees WHERE EmpName LIKE 'A%';
+#12..........................................................................................
+SELECT * FROM Employees WHERE Salary BETWEEN 45000 AND 60000;
+#13..........................................................................................
+SELECT e.EmpName, d.DeptName 
+FROM Employees e 
+JOIN Departments d ON e.DeptID = d.DeptID;
+#14..........................................................................................
+SELECT DeptID, COUNT(*) 
+FROM Employees 
+GROUP BY DeptID;
+#15..........................................................................................
+SELECT e.EmpName, d.DeptName 
+FROM Employees e 
+LEFT JOIN Departments d ON e.DeptID = d.DeptID;
